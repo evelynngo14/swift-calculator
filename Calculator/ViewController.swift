@@ -8,12 +8,35 @@
 import UIKit
 
 class ViewController: UIViewController {
-
+    
+    @IBOutlet weak var number1: UITextField!
+    @IBOutlet weak var number2: UITextField!
+    @IBOutlet weak var resultLabel: UILabel!
+    
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
     }
-
-
+    
+    @IBAction func add(_sender: UIButton) {
+        let answer = Double(number1.text!)! + Double(number2.text!)!
+        resultLabel.text = "Answer: \(answer)"
+    }
+    
+    @IBAction func subtract(_sender: UIButton) {
+        let answer = Double(number1.text!)! - Double(number2.text!)!
+        resultLabel.text = "Answer: \(answer)"
+    }
+    
+    @IBAction func multiply(_sender: UIButton) {
+        let answer = Double(number1.text!)! * Double(number2.text!)!
+        resultLabel.text = "Answer: \(answer)"
+    }
+    
+    @IBAction func divide(_sender: UIButton) {
+        let answer = Double(number1.text!)! / Double(number2.text!)!
+        resultLabel.text = "Answer: \(answer)"
+    }
+    
 }
-
